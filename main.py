@@ -11,8 +11,8 @@ of his own origin). Stdlib only, deterministic.
 import os
 
 LINE = (
-    "The locksmith who could open anything spent forty years unable to "
-    "pick the one drawer in his late mother's desk, until he finally paid "
+    "The locksmith who could open anything spent forty years failing to "
+    "pick the one drawer in his late mother's desk, until he paid "
     "a neighbor's kid five dollars to jiggle it open and found his own "
     "adoption papers."
 )
